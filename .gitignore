@@ -6,5 +6,17 @@ models/
 sandbox/
 support_test/
 wheels/
+llama_bin_old/
+
 llama_server_vlm.log
 llama_server.log
+rsmeta.db
+GX010006.mp4
+GX010004.mp4
+0038.png
+0039.png
+agent_tasks.json
+output.png
+output2.png
+hello.txt
+
